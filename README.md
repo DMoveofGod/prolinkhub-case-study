@@ -38,3 +38,9 @@ The system is built as a set of coordinated n8n workflows triggered by Supabase 
 
 
 This is a case study for a proprietary client project — source code is not public due to client confidentiality. Happy to walk through the architecture or demo the live activity log o
+
+## Confidentiality
+
+This is a proprietary client project. Source code, private workflows, customer data, and business metrics are not public. I can walk through the architecture and implementation approach during an Upwork consultation.
+
+**[Hire me on Upwork](https://www.upwork.com/freelancers/moveofgod)**
