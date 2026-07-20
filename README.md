@@ -5,17 +5,17 @@
 > A proprietary Sales OS that centralizes lead management, follow-up workflows, opportunity recovery, and field-sales operations.
 
 
-Role: Freelance Full-Stack Developer & Automation Engineer
-Client: William Macon, CEO — ProLinkHub.ai / R.S. Andrews–Bardi
-Stack: n8n · Supabase · Twilio · Claude API (OCR + Voice) · Lovable · APITemplate
-Live site : https://prolinkhub.ai
+**Role:** Freelance Full-Stack Developer & Automation Engineer  
+**Client:** William Macon, CEO — ProLinkHub.ai / R.S. Andrews–Bardi  
+**Stack:** n8n · Supabase · Twilio · Claude API (OCR + Voice) · Lovable · APITemplate  
+**Live site:** https://prolinkhub.ai
 
 
-The Problem
+## The Problem
 
 R.S. Andrews–Bardi's HVAC field sales team had no unified system to track jobs, calculate commissions, or keep sales reps updated in real time. Commission calculations were manual and error-prone, job documentation was scattered, and reps had no live visibility into their own activity or earnings.
 
-What I Built
+## What I Built
 
 A full automation backbone connecting the field sales workflow end-to-end:
 
@@ -28,11 +28,11 @@ Automated PDF Generation — job reports and commission statements generated aut
 Lovable Frontend — a real-time activity log dashboard so the sales team can see commissions and job status update live, no refresh needed.
 
 
-Outcome
+## Outcome
 
 The sales team moved from manual, delayed commission tracking to a live, automated system — reducing admin overhead and giving reps real-time visibility into their own performance and earnings.
 
-Architecture Notes
+## Architecture Notes
 
 The system is built as a set of coordinated n8n workflows triggered by Supabase webhooks, with Claude API calls handling unstructured input (scanned docs, voice notes) and converting them into structured job records. The Lovable frontend polls Supabase in real time to reflect activity as it happens.
 
