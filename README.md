@@ -1,4 +1,9 @@
-ProLinkHub — HVAC Field Sales Automation Platform
+# ProLinkHub — HVAC Field Sales Automation Platform
+
+![ProLinkHub Sales Flywheel](assets/Screenshot%202026-07-20%20114404.png)
+
+> A proprietary Sales OS that centralizes lead management, follow-up workflows, opportunity recovery, and field-sales operations.
+
 
 Role: Freelance Full-Stack Developer & Automation Engineer
 Client: William Macon, CEO — ProLinkHub.ai / R.S. Andrews–Bardi
